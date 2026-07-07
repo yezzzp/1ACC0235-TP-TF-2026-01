@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clasificador de Recibos — Comparativa de Modelos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1> Clasificador de Recibos</h1>
+        <p class="subtitle">Comparativa: Pipeline Clásico vs EfficientNetV2-S</p>
+
+        <div class="upload-box" id="uploadBox">
+            <input type="file" id="fileInput" accept="image/*" hidden>
+            <p id="uploadText"> Arrastra una imagen o haz clic para seleccionar</p>
+        </div>
+
+        <button id="btnAnalizar" disabled>Analizar Recibo</button>
+
+        <div id="loading" class="loading hidden">⏳ Procesando ambos modelos...</div>
+
+        <div id="resultados" class="resultados hidden">
+            <div class="imagen-panel">
+                <img id="imgPreview" src="" alt="Recibo">
+            </div>
+
+            <div class="comparacion">
+                <div class="modelo-card modelo1">
+                    <h2> Modelo 1: Pipeline Clásico</h2>
+                    <div class="resultado-item"><span>Q1 Calidad:</span> <strong id="m1_q1"></strong></div>
+                    <div class="resultado-item"><span>Q2 Estado:</span> <strong id="m1_q2"></strong></div>
+                    <div class="resultado-item"><span>Q3 Layout:</span> <strong id="m1_q3"></strong></div>
+                    <div class="tiempo">⏱️ <span id="m1_tiempo"></span> ms</div>
+                </div>
+
+                <div class="modelo-card modelo2">
+                    <h2> Modelo 2: EfficientNetV2-S</h2>
+                    <div class="resultado-item"><span>Q1 Calidad:</span> <strong id="m2_q1"></strong></div>
+                    <div class="resultado-item"><span>Q2 Estado:</span> <strong id="m2_q2"></strong></div>
+                    <div class="resultado-item"><span>Q3 Layout:</span> <strong id="m2_q3"></strong></div>
+                    <div class="tiempo">⏱️ <span id="m2_tiempo"></span> ms</div>
+                </div>
+            </div>
+
+            <div class="ganador" id="ganadorVelocidad"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

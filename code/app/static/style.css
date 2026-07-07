@@ -1,0 +1,58 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+body { background: #f4f6f8; padding: 30px; }
+.container { max-width: 900px; margin: 0 auto; }
+h1 { text-align: center; color: #2c3e50; }
+.subtitle { text-align: center; color: #7f8c8d; margin-bottom: 25px; }
+
+.upload-box {
+    border: 3px dashed #3498db;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    cursor: pointer;
+    background: white;
+    transition: 0.2s;
+}
+.upload-box:hover { background: #eaf4fc; }
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 30px;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:disabled { background: #bdc3c7; cursor: not-allowed; }
+
+.loading { text-align: center; font-size: 18px; color: #e67e22; margin-top: 15px; }
+.hidden { display: none; }
+
+.resultados { margin-top: 30px; }
+.imagen-panel { text-align: center; margin-bottom: 20px; }
+.imagen-panel img { max-width: 350px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
+
+.comparacion { display: flex; gap: 20px; }
+.modelo-card {
+    flex: 1;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.modelo1 { border-top: 5px solid #3498db; }
+.modelo2 { border-top: 5px solid #e67e22; }
+
+.resultado-item { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #ecf0f1; }
+.tiempo { margin-top: 15px; font-weight: bold; text-align: center; color: #27ae60; }
+
+.ganador {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #16a085;
+}
